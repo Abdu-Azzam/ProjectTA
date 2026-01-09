@@ -1,0 +1,62 @@
+body {
+  background: #1f1f1f;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 50px;
+}
+
+h1,
+h2 {
+  margin-bottom: 10px;
+}
+
+.cash-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #2b2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.cash-table th {
+  background: #3d3d3d;
+  padding: 12px;
+  text-align: left;
+}
+
+.cash-table td {
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #2b2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+}
+
+input,
+select {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #6f73ff;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
